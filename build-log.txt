@@ -1,9 +1,7 @@
-FEED UNREACHABLE: HTTP Error 403: Forbidden
-Using saved copy: always-on-discount.xml
-Using saved copy: feed.xml
-Using saved copy: learners-permit.xml
-Using saved copy: protect-the-children.xml
-Using saved copy: the-mirror-flattered-me-anyway.xml
-Using saved copy: the-window.xml
   updated: Always on Discount
+  updated: The Mirror Flattered Me Anyway
+  updated: Learner's Permit
+  updated: The Window
+  updated: Protect the Children
+  updated: Apocaloptimist
 Built 17 pieces into /home/runner/work/woodle-quest/woodle-quest/site
