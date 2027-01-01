@@ -6,5 +6,4 @@ Using saved copy: learners-permit.xml
 Using saved copy: protect-the-children.xml
 Using saved copy: the-mirror-flattered-me-anyway.xml
 Using saved copy: the-window.xml
-  updated: AI at the Kitchen Table
 Built 18 pieces into /home/runner/work/woodle-quest/woodle-quest/site
